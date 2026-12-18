@@ -1,0 +1,28 @@
+{
+  "traffic": [
+    {"zone": "Downtown",   "vehicles_per_hour": 4850, "capacity_per_hour": 5000, "avg_speed_kmh": 9,  "signal_cycle_s": 90},
+    {"zone": "University", "vehicles_per_hour": 2640, "capacity_per_hour": 3000, "avg_speed_kmh": 18, "signal_cycle_s": 75},
+    {"zone": "Harbor",     "vehicles_per_hour": 1800, "capacity_per_hour": 3000, "avg_speed_kmh": 34, "signal_cycle_s": 60},
+    {"zone": "Industrial", "vehicles_per_hour": 2100, "capacity_per_hour": 3500, "avg_speed_kmh": 38, "signal_cycle_s": 60},
+    {"zone": "Residential","vehicles_per_hour": 1500, "capacity_per_hour": 3000, "avg_speed_kmh": 40, "signal_cycle_s": 60}
+  ],
+  "energy": [
+    {"district": "Industrial",  "consumption_mwh": 930, "capacity_mwh": 1000, "renewable_share_pct": 12},
+    {"district": "Downtown",    "consumption_mwh": 780, "capacity_mwh": 1000, "renewable_share_pct": 25},
+    {"district": "Residential", "consumption_mwh": 640, "capacity_mwh": 900,  "renewable_share_pct": 40},
+    {"district": "University",  "consumption_mwh": 300, "capacity_mwh": 450,  "renewable_share_pct": 55}
+  ],
+  "safety": {
+    "incidents": [
+      {"id": "INC-101", "zone": "Downtown", "type": "traffic accident", "severity": 4, "minutes_ago": 12},
+      {"id": "INC-102", "zone": "Harbor",   "type": "crowd gathering",  "severity": 2, "minutes_ago": 40},
+      {"id": "INC-103", "zone": "University","type": "power outage in a street", "severity": 3, "minutes_ago": 25}
+    ],
+    "cameras_offline": ["Cam-14 Downtown", "Cam-22 Harbor"]
+  },
+  "transport": [
+    {"line": "L1", "zones": ["Downtown", "University"], "buses_active": 8, "buses_spare": 2, "avg_wait_min": 14},
+    {"line": "L2", "zones": ["Harbor", "Industrial"],    "buses_active": 6, "buses_spare": 3, "avg_wait_min": 6},
+    {"line": "L3", "zones": ["Residential", "Downtown"], "buses_active": 7, "buses_spare": 1, "avg_wait_min": 9}
+  ]
+}

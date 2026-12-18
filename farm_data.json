@@ -1,0 +1,21 @@
+{
+  "fields": [
+    {"field": "North-1", "crop": "Wheat",  "area_ha": 12, "soil_moisture_pct": 18, "temp_c": 31, "ndvi": 0.42, "days_to_harvest": 9,  "expected_tons": 48},
+    {"field": "North-2", "crop": "Tomato", "area_ha": 4,  "soil_moisture_pct": 27, "temp_c": 36, "ndvi": 0.55, "days_to_harvest": 5,  "expected_tons": 60},
+    {"field": "South-1", "crop": "Olive",  "area_ha": 20, "soil_moisture_pct": 42, "temp_c": 29, "ndvi": 0.71, "days_to_harvest": 60, "expected_tons": 40},
+    {"field": "East-1",  "crop": "Corn",   "area_ha": 8,  "soil_moisture_pct": 33, "temp_c": 30, "ndvi": 0.66, "days_to_harvest": 6,  "expected_tons": 56}
+  ],
+  "weather": {"rain_next_48h_mm": 4, "rain_next_7d_mm": 12, "max_temp_next_3d_c": [34, 37, 36]},
+  "supply_chain": {
+    "storage_capacity_tons": 100,
+    "storage_used_tons": 35,
+    "trucks_available": 3,
+    "truck_capacity_tons": 20,
+    "transport_cost_per_km_per_ton": 0.4,
+    "markets": [
+      {"market": "Fes Central Market",   "price_per_ton": 310, "demand_tons": 80,  "distance_km": 15},
+      {"market": "Casablanca Wholesale", "price_per_ton": 360, "demand_tons": 120, "distance_km": 290},
+      {"market": "Export Hub Tangier",   "price_per_ton": 420, "demand_tons": 60,  "distance_km": 300}
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+[
+  {"symbol": "AAPL", "sector": "Technology", "quantity": 13, "purchase_price": 1202.57, "total_invested": 15633.41, "purchase_date": "2022-03-12"},
+  {"symbol": "JPM", "sector": "Financials", "quantity": 20, "purchase_price": 135.20, "total_invested": 2704.00, "purchase_date": "2022-06-01"},
+  {"symbol": "XOM", "sector": "Energy", "quantity": 30, "purchase_price": 88.40, "total_invested": 2652.00, "purchase_date": "2023-01-15"},
+  {"symbol": "JNJ", "sector": "Healthcare", "quantity": 15, "purchase_price": 165.00, "total_invested": 2475.00, "purchase_date": "2023-04-20"}
+]
